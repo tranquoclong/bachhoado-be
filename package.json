@@ -7,7 +7,7 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
-    "start": "nodemon --files -r tsconfig-paths/register src/index.ts",
+    "start": "node ./build/src/index.js",
     "build": "tsc --project ./ && tsc-alias",
     "prod": "tsc --project ./ && tsc-alias && node ./build/src/index.js production",
     "import-data": "npx ts-node -r tsconfig-paths/register scripts/import-data.ts",
